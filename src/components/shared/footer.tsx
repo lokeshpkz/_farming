@@ -19,7 +19,7 @@ const DiscordIcon = (props: React.SVGProps<SVGSVGElement>) => (
 export default function Footer() {
   return (
     <footer className="bg-background border-t">
-      <div className="container mx-auto py-6 px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between">
+      <div className="container mx-auto py-6 flex flex-col sm:flex-row items-center justify-between">
         <p className="text-sm text-muted-foreground mb-4 sm:mb-0">
           © {new Date().getFullYear()} CookieFarmer. All rights reserved.
         </p>

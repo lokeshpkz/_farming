@@ -26,7 +26,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background">
-      <div className="container flex h-16 items-center px-4 sm:px-6 lg:px-8">
+      <div className="container flex h-16 items-center">
         <div className="mr-4 flex items-center">
           <Tractor className="h-6 w-6 mr-2 text-primary" />
           <span className="font-bold text-lg">CookieFarmer</span>
