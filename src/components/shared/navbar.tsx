@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { LogOut, Cookie } from "lucide-react";
+import { LogOut, Tractor } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/shared/theme-toggle";
@@ -28,7 +28,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b bg-background">
       <div className="container flex h-16 items-center px-4 sm:px-6 lg:px-8">
         <div className="mr-4 flex items-center">
-          <Cookie className="h-6 w-6 mr-2 text-primary" />
+          <Tractor className="h-6 w-6 mr-2 text-primary" />
           <span className="font-bold text-lg">CookieFarmer</span>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">

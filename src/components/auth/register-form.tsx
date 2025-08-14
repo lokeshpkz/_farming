@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import Link from "next/link";
-import { Cookie, Loader2 } from "lucide-react";
+import { Tractor, Loader2 } from "lucide-react";
 
 import { registerSchema, type RegisterFormData } from "@/lib/schemas";
 import { Button } from "@/components/ui/button";
@@ -66,7 +66,7 @@ export function RegisterForm() {
     <Card>
       <CardHeader className="text-center">
         <div className="flex justify-center items-center mb-4">
-          <Cookie className="h-8 w-8 text-primary" />
+          <Tractor className="h-8 w-8 text-primary" />
         </div>
         <CardTitle className="text-2xl">Create an Account</CardTitle>
         <CardDescription>Enter your details below to start farming.</CardDescription>
