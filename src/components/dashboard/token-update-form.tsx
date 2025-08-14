@@ -61,8 +61,8 @@ export function TokenUpdateForm() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Update Tokens</CardTitle>
-        <CardDescription>Enter your new cookie and XSRF token here.</CardDescription>
+        <CardTitle>Update API Tokens</CardTitle>
+        <CardDescription>Enter your new cookie and XSRF token to keep the farm running.</CardDescription>
       </CardHeader>
       <CardContent>
         <Form {...form}>
@@ -74,7 +74,7 @@ export function TokenUpdateForm() {
                 <FormItem>
                   <FormLabel>Cookie</FormLabel>
                   <FormControl>
-                    <Textarea placeholder="Enter your full cookie value" {...field} />
+                    <Textarea placeholder="Enter your full cookie value" {...field} rows={4} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -87,7 +87,7 @@ export function TokenUpdateForm() {
                 <FormItem>
                   <FormLabel>XSRF Token</FormLabel>
                   <FormControl>
-                    <Textarea placeholder="Enter your XSRF token" {...field} />
+                    <Textarea placeholder="Enter your XSRF token" {...field} rows={2} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>

@@ -40,7 +40,10 @@ export function FarmingToggle({ initialFarmingStatus }: FarmingToggleProps) {
   };
 
   return (
-    <div className="flex items-center space-x-2">
+    <div className="flex items-center justify-between rounded-lg border p-3">
+      <Label htmlFor="farming-mode" className="font-medium">
+        {isLoading ? "Updating..." : isFarming ? "Farming Active" : "Farming Paused"}
+      </Label>
       <Switch
         id="farming-mode"
         checked={isFarming}
@@ -48,9 +51,6 @@ export function FarmingToggle({ initialFarmingStatus }: FarmingToggleProps) {
         disabled={isLoading}
         aria-label="Toggle farming"
       />
-      <Label htmlFor="farming-mode" className="text-lg">
-        {isLoading ? "Updating..." : isFarming ? "Farming Active" : "Farming Paused"}
-      </Label>
     </div>
   );
 }

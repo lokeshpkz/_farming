@@ -11,6 +11,7 @@ import { FarmingToggle } from "@/components/dashboard/farming-toggle";
 import { useToast } from "@/hooks/use-toast";
 import type { TrackingData } from "@/lib/types";
 import { Separator } from "@/components/ui/separator";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 
 interface CreditsResponse {
   tracking: TrackingData;
@@ -84,31 +85,35 @@ export default function DashboardPage() {
   }
 
   return (
-    <div className="container mx-auto space-y-8">
+    <div className="container mx-auto py-8 px-4 sm:px-6 lg:px-8 space-y-8">
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <h1 className="text-3xl font-bold tracking-tight">Dashboard</h1>
           <p className="text-muted-foreground">Welcome to your CookieFarmer dashboard.</p>
         </div>
-        <div className="flex items-center gap-4">
-            {creditsData && <FarmingToggle initialFarmingStatus={creditsData.farmingStarted} />}
-            <Button onClick={() => fetchData(true)} disabled={isRefreshing} variant="outline">
-              <RotateCw className={`mr-2 h-4 w-4 ${isRefreshing ? 'animate-spin' : ''}`} />
-              Refresh
-            </Button>
-        </div>
       </div>
       
       <CreditsSection credits={creditsData?.tracking ?? null} />
       
-      <Separator />
-
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
-        <div className="lg:col-span-2">
+        <div className="lg:col-span-2 space-y-8">
             <StoreInfoSection storeInfo={storeInfo} />
-        </div>
-        <div className="lg:col-span-1">
             <TokenUpdateForm />
+        </div>
+        <div className="lg:col-span-1 space-y-6">
+            <Card>
+                <CardHeader>
+                    <CardTitle>Farming Status</CardTitle>
+                    <CardDescription>Control your credit farming activity.</CardDescription>
+                </CardHeader>
+                <CardContent className="flex flex-col gap-4">
+                    {creditsData && <FarmingToggle initialFarmingStatus={creditsData.farmingStarted} />}
+                    <Button onClick={() => fetchData(true)} disabled={isRefreshing} variant="outline" className="w-full">
+                      <RotateCw className={`mr-2 h-4 w-4 ${isRefreshing ? 'animate-spin' : ''}`} />
+                      Refresh Data
+                    </Button>
+                </CardContent>
+            </Card>
         </div>
       </div>
     </div>

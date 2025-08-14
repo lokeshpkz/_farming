@@ -10,7 +10,7 @@ export interface TrackingData {
 export interface AuthData {
   username: string;
   email: string;
-  passwordHash: string; // Storing hash instead of plain password
+  passwordHash: string;
   cookie: string;
   xsrfToken: string;
   farmingStarted: boolean;
