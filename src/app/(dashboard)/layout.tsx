@@ -1,4 +1,5 @@
 import Navbar from "@/components/shared/navbar";
+import Footer from "@/components/shared/footer";
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -7,6 +8,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
       <main className="flex-1">
         {children}
       </main>
+      <Footer />
     </div>
   );
 }
